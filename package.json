@@ -1,0 +1,15 @@
+{
+  "name": "todo-microservices",
+  "version": "1.0.0",
+  "description": "Todo application built with Node.js microservices",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix api-gateway && npm install --prefix auth-service && npm install --prefix todo-service",
+    "start:gateway": "npm start --prefix api-gateway",
+    "start:auth": "npm start --prefix auth-service",
+    "start:todo": "npm start --prefix todo-service",
+    "dev:gateway": "npm run dev --prefix api-gateway",
+    "dev:auth": "npm run dev --prefix auth-service",
+    "dev:todo": "npm run dev --prefix todo-service"
+  }
+}
